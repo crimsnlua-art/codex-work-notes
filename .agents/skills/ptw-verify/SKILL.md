@@ -10,7 +10,7 @@ description: PTW GUARDIAN 정적 웹(B안)을 Node·파이썬 없이 Edge 헤드
 $edge = (Get-ChildItem "C:\Program Files*\Microsoft\Edge\Application\msedge.exe" | Select-Object -First 1).FullName
 ```
 
-## 2. 정답표 대조 결과 읽기
+## 2. 검증 결과 읽기
 `& $edge ... --dump-dom` 은 PowerShell 에서 출력이 비어 나온다. **Start-Process 로 파일에 받아야 한다.**
 ```powershell
 $p = (Resolve-Path .\verify.html).Path -replace '\\','/'
@@ -18,7 +18,7 @@ $out = "$env:TEMP\ptw_dom.txt"
 Start-Process -FilePath $edge -ArgumentList @("--headless=new","--disable-gpu","--no-first-run","--user-data-dir=$env:TEMP\ptw_edge","--virtual-time-budget=30000","--dump-dom","file:///$p") -RedirectStandardOutput $out -NoNewWindow -Wait
 ((Get-Content $out -Raw -Encoding UTF8) -replace '<script[\s\S]*?</script>','' -replace '<[^>]+>',' ' -replace '\s+',' ')
 ```
-결과 글에 "1000 / 1000건 일치 · 불일치 0건", "13 / 13건 정상 전환" 이 있어야 통과.
+결과 글에 "시험 사례 N/N"(N 40 이상), "두 엔진 일치 1000/1000", "시정 K/K 정상" 이 있어야 통과.
 
 ## 3. PC 화면 사진
 ```powershell
