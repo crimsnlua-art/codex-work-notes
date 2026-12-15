@@ -18,7 +18,7 @@ $out = "$env:TEMP\ptw_dom.txt"
 Start-Process -FilePath $edge -ArgumentList @("--headless=new","--disable-gpu","--no-first-run","--user-data-dir=$env:TEMP\ptw_edge","--virtual-time-budget=30000","--dump-dom","file:///$p") -RedirectStandardOutput $out -NoNewWindow -Wait
 ((Get-Content $out -Raw -Encoding UTF8) -replace '<script[\s\S]*?</script>','' -replace '<[^>]+>',' ' -replace '\s+',' ')
 ```
-결과 글에 "300 / 300건 일치 · 불일치 0건", "10 / 10건 정상 전환" 이 있어야 통과.
+결과 글에 "1000 / 1000건 일치 · 불일치 0건", "13 / 13건 정상 전환" 이 있어야 통과.
 
 ## 3. PC 화면 사진
 ```powershell
