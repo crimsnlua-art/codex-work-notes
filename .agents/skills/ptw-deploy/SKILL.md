@@ -7,7 +7,12 @@ description: PTW GUARDIAN 을 git·Node 없이 깃허브 웹 업로드와 Vercel
 
 Codex 는 배포할 파일 목록을 정리하고, 사람에게 아래 순서를 짧게 안내한다(로그인·클릭은 사람이 한다).
 
-## 첫 배포
+## 가장 빠른 길: Vercel Drop (git·깃허브 없이)
+1. 배포 폴더(맨 위에 `index.html`)를 zip 하나로 묶는다(PowerShell `Compress-Archive`).
+2. 사람이 브라우저에서 vercel.com 로그인 → Drop 화면(vercel.com/drop)에 zip 또는 폴더를 끌어다 놓기 → 나온 주소를 기록.
+3. 로그인 없이 올린 배포는 만료될 수 있으니 반드시 로그인한 계정으로 올린다. 고칠 때는 새 zip 으로 다시 Drop.
+
+## 첫 배포(깃허브 경유)
 1. 배포 폴더 확인: `index.html` 이 맨 위에 있고, 필요 없는 파일(`docs/작업기록.md` 의 임시 사진 등) 제외. 파일 수 세기(깃허브 웹은 한 번에 100개 이하).
 2. 깃허브 웹: New repository(비공개 가능) → "uploading an existing file" → 폴더 안 파일을 끌어다 놓기 → Commit.
 3. Vercel 웹: Add New → Project → 그 저장소 Import → Framework Preset "Other", Build Command 비움, Output Directory 비움 → Deploy.
