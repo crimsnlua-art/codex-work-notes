@@ -31,6 +31,7 @@
 - 시정조치는 허가서를 보완하는 방향만(위험성평가 요구를 약하게 바꾸는 패치 금지).
 - 휴대폰 폭 390px 에서 가로 넘침 없음.
 - 검증·배포 방법은 스킬 참고: `.agents/skills/ptw-verify`, `.agents/skills/ptw-deploy`.
+- 디자인은 외부 공개 스킬 2개를 주소에서 읽어 참고한다(파일로 옮기지 않음). 주소는 `docs/00_시작_지시서.md` 5절.
 
 ## Windows 주의
 - PowerShell 에서 `npm` 이 실행 정책으로 막히면 `npm.cmd`, `npx.cmd`.
