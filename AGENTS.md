@@ -15,7 +15,7 @@
 ## 시작 순서
 0. **자료 합치기(가장 먼저)**: 이 저장소에는 작업 방식만 있다. 사람은 SharePoint 에서 받은 폴더(데이터 · 첨부사진 · 문서)를 통째로 `_자료/` 에 넣어 둔다. **Codex 가 직접 옮긴다.** 빠진 것이 있으면 목록을 `docs/작업기록.md` 에 적고 사람에게 알린다.
    - `_자료/데이터/*.csv` → `data/` · `_자료/첨부사진/*.png` → `att/` · `_자료/문서/*.md` → `docs/` (md 가 없으면 PDF 를 읽는다). 폴더 이름이 조금 달라도 내용으로 찾아 옮긴다
-   - 확인: `data/` CSV 4개(permits · ra_rows · attachments · roster) · `att/photo_*.png` 32장 · `docs/01_데이터설명.md` · `docs/02_점검규칙.md`
+   - 확인: `data/` CSV 6개(permits · checks · signatures · ra_rows · attachments · roster) · `att/photo_*.png` 32장 · `docs/01_데이터설명.md` · `docs/02_점검규칙.md`
    - 받는 자료는 **재료뿐**이다(정답표·시정 데이터·완성 코드 없음). 앱 데이터 구조·변환·검증 장치·시연 장면은 전부 오늘 만든다.
 1. `docs/00_시작_지시서.md` → `docs/01_역할별_지시문.md` → `docs/02_B안_정적웹.md` 를 읽는다.
 2. 0-1 환경 점검(5분)을 표로 `docs/작업기록.md` 맨 위에 남기고 A안/B안을 정한다. **기본은 B안**(설치·빌드 없는 정적 웹).
